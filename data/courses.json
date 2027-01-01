@@ -1,0 +1,3338 @@
+[
+  {
+    "code": "AI240",
+    "number": "1792400",
+    "title": "Introduction to Artificial Intelligence",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI244",
+    "number": "1792442",
+    "title": "Artificial Intelligence Programming",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=744"
+  },
+  {
+    "code": "AI245",
+    "number": "1792450",
+    "title": "Artificial Intelligence Programming Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=744"
+  },
+  {
+    "code": "AI249",
+    "number": "1792490",
+    "title": "Machine Learning",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI250",
+    "number": "1792500",
+    "title": "Machine Learning Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=744"
+  },
+  {
+    "code": "AI275",
+    "number": "1792750",
+    "title": "Digital Logic Design and Computer Organization",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=744"
+  },
+  {
+    "code": "AI328",
+    "number": "1793280",
+    "title": "Big Data Processing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI329",
+    "number": "1793290",
+    "title": "Big Data Processing Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=744"
+  },
+  {
+    "code": "AI342",
+    "number": "1793420",
+    "title": "Deep Learning",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI343",
+    "number": "1793430",
+    "title": "Deep Learning Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=744"
+  },
+  {
+    "code": "AI350",
+    "number": "1793500",
+    "title": "Data Science",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=744"
+  },
+  {
+    "code": "AI356",
+    "number": "1793560",
+    "title": "Information Retrieval",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI362",
+    "number": "1793620",
+    "title": "Computer Networks and Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI365",
+    "number": "1793650",
+    "title": "Information Security and Privacy",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI375",
+    "number": "1793750",
+    "title": "Digital Image Processing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI376",
+    "number": "1793760",
+    "title": "Digital Image Processing Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI378",
+    "number": "1793781",
+    "title": "Intelligent Embedded Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI380",
+    "number": "1793800",
+    "title": "Optimization Algorithms",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=602"
+  },
+  {
+    "code": "AI381",
+    "number": "1793810",
+    "title": "Machine Learning Operations",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI421",
+    "number": "1794210",
+    "title": "Cloud Computing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI442",
+    "number": "1794420",
+    "title": "Artificial Intelligence Planning",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI443",
+    "number": "1794430",
+    "title": "Multi-Agent Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI445",
+    "number": "1794450",
+    "title": "Natural Language Processing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=744"
+  },
+  {
+    "code": "AI446",
+    "number": "1794461",
+    "title": "Natural Language Processing Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=744"
+  },
+  {
+    "code": "AI447",
+    "number": "1794471",
+    "title": "Computer Vision",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI448",
+    "number": "1794481",
+    "title": "Computer Vision Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI452",
+    "number": "1794520",
+    "title": "Semantic Web",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI453",
+    "number": "1794530",
+    "title": "Social Networks Analysis",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI454",
+    "number": "1794540",
+    "title": "Business Intelligence",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=744"
+  },
+  {
+    "code": "AI455",
+    "number": "1794550",
+    "title": "Pattern Recognition",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=744"
+  },
+  {
+    "code": "AI457",
+    "number": "1794570",
+    "title": "Recommender Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=744"
+  },
+  {
+    "code": "AI471",
+    "number": "1794711",
+    "title": "Artificial Intelligence for Games and Virtual Reality",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI472",
+    "number": "",
+    "title": "Artificial Intelligence for Games and Virtual Reality Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/SiteAssets/Pages/Programs/AI-English-StudyPlan-2025.pdf"
+  },
+  {
+    "code": "AI474",
+    "number": "1794740",
+    "title": "Extended Reality",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/Pages/viewplan.aspx?planno=602"
+  },
+  {
+    "code": "AI477",
+    "number": "1794770",
+    "title": "Robotics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI478",
+    "number": "",
+    "title": "Robotics Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/SiteAssets/Pages/Programs/AI-English-StudyPlan-2025.pdf"
+  },
+  {
+    "code": "AI481",
+    "number": "1794810",
+    "title": "Artificial Intelligence for Medicine and Healthcare",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=744"
+  },
+  {
+    "code": "AI482",
+    "number": "1794820",
+    "title": "Artificial Intelligence for Computational Biology and Bioinformatics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=744"
+  },
+  {
+    "code": "AI483",
+    "number": "1794830",
+    "title": "Artificial Intelligence for Financial and Industrial Applications",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=744"
+  },
+  {
+    "code": "AI484",
+    "number": "1794840",
+    "title": "Fuzzy Logic",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=744"
+  },
+  {
+    "code": "AI485",
+    "number": "1794850",
+    "title": "Drones and Autonomous Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI490",
+    "number": "1794900",
+    "title": "Internship",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI491",
+    "number": "1794911",
+    "title": "Graduation Project (1)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI492",
+    "number": "1794921",
+    "title": "Graduation Project (I1)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI494",
+    "number": "1794940",
+    "title": "Research Methods in Artificial Intelligence",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI495A",
+    "number": "1794950",
+    "title": "Special Topics in Artificial Intelligence (1)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI495B",
+    "number": "1794951",
+    "title": "Special Topics in Artificial Intelligence (2)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "AI495C",
+    "number": "1794952",
+    "title": "Special Topics in Artificial Intelligence (3)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=834"
+  },
+  {
+    "code": "CG210",
+    "number": "2022100",
+    "title": "Visual Programming",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG220",
+    "number": "2022200",
+    "title": "Graphic Design and Illustration",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG221",
+    "number": "2022210",
+    "title": "Concept of Storyboarding for Computer Games",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG230",
+    "number": "2022300",
+    "title": "Introduction to Computer Games",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG280",
+    "number": "2022800",
+    "title": "Algorithmic Problem Solving and Computational Geometry",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG320",
+    "number": "2023201",
+    "title": "3D Modeling for Games",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG321",
+    "number": "2023210",
+    "title": "Texturing and Lighting for Games",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG322",
+    "number": "2023220",
+    "title": "Techniques of 2D/3D Animation",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG323",
+    "number": "2023230",
+    "title": "3D Modeling for Games (Lab)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG330",
+    "number": "2023300",
+    "title": "Introduction to Computer Graphics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG331",
+    "number": "2023311",
+    "title": "Game Design and Development",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG332",
+    "number": "2023321",
+    "title": "Game Design and Development",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG333",
+    "number": "2023330",
+    "title": "Game Design and Development",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG334",
+    "number": "2023340",
+    "title": "Game Design and Development",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG360",
+    "number": "2023600",
+    "title": "Computer Networks and Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG370",
+    "number": "2023700",
+    "title": "Human Computer Interaction",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG391",
+    "number": "2023910",
+    "title": "Practical Training",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG420",
+    "number": "2024201",
+    "title": "Rigging for Computer Animation",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG421",
+    "number": "2024210",
+    "title": "Character Animation for Gaming",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG422",
+    "number": "2024220",
+    "title": "Advanced 3D Modeling",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG423",
+    "number": "2024230",
+    "title": "Advanced 3D Animation",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG424",
+    "number": "2024240",
+    "title": "Game Design Workshop",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG425",
+    "number": "2024250",
+    "title": "Rigging for Computer Animation (Lab)",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG431",
+    "number": "2024311",
+    "title": "Introduction to Mobile Gaming (Lab)",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG432",
+    "number": "2024320",
+    "title": "Advanced Cinematography",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG440",
+    "number": "2024400",
+    "title": "Operating Systems and Game Architecture Optimization",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG450",
+    "number": "2024500",
+    "title": "AI for Games",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG481",
+    "number": "2024810",
+    "title": "Interactive Game and Audio",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG482",
+    "number": "2024820",
+    "title": "3D Visual Effects",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG483",
+    "number": "2024830",
+    "title": "Digital Imaging",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG484",
+    "number": "2024840",
+    "title": "Digital Realities: Introducing Immersive Technologies",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG485",
+    "number": "2024850",
+    "title": "Topics in Game Studies",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG491",
+    "number": "2024911",
+    "title": "Graduation Project (1)",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CG492",
+    "number": "2024921",
+    "title": "Graduation Project (2)",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CIS100",
+    "number": "1741000",
+    "title": "Computer Skills",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=99"
+  },
+  {
+    "code": "CIS131",
+    "number": "1741310",
+    "title": "Fundamentals of Information Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS150",
+    "number": "1741500",
+    "title": "Introduction to Management",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS181",
+    "number": "1741810",
+    "title": "Economics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS200",
+    "number": "1742000",
+    "title": "Professional and Ethical Issues in Computing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS201",
+    "number": "1742010",
+    "title": "Introduction to Web Design",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS202",
+    "number": "1742020",
+    "title": "Communication Skills",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS203",
+    "number": "1742031",
+    "title": "Communication and Professional Ethics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS221",
+    "number": "1742210",
+    "title": "Fundamentals of Database Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS228",
+    "number": "1742280",
+    "title": "Fundamentals of Database Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=110"
+  },
+  {
+    "code": "CIS230",
+    "number": "1742300",
+    "title": "Information Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS231",
+    "number": "1742310",
+    "title": "Introduction to Information Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS251",
+    "number": "1742510",
+    "title": "Accounting",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=158"
+  },
+  {
+    "code": "CIS252",
+    "number": "1742520",
+    "title": "Accounting",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS255",
+    "number": "1742550",
+    "title": "Marketing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS262",
+    "number": "1742620",
+    "title": "Accounting",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS271",
+    "number": "1742710",
+    "title": "Managment Information Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS285",
+    "number": "1742850",
+    "title": "Marketing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS302",
+    "number": "1743020",
+    "title": "Fundamentals of Multimedia",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=110"
+  },
+  {
+    "code": "CIS310",
+    "number": "1743100",
+    "title": "Software Engineering",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS321",
+    "number": "1743210",
+    "title": "Data Mining",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS322",
+    "number": "1743220",
+    "title": "Data Warehousing and Big Data",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS328",
+    "number": "1743280",
+    "title": "Database Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS329",
+    "number": "1743291",
+    "title": "Data Warehousing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=110"
+  },
+  {
+    "code": "CIS330",
+    "number": "1743300",
+    "title": "Decision Support Systems & Intelligent Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=110"
+  },
+  {
+    "code": "CIS332",
+    "number": "1743321",
+    "title": "Systems Analysis and Design",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS335",
+    "number": "1743350",
+    "title": "IT Project Management",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS337",
+    "number": "1743370",
+    "title": "Information Systems Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS338",
+    "number": "1743380",
+    "title": "Health Information Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS339",
+    "number": "1743390",
+    "title": "Systems Analysis and Design",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS340",
+    "number": "1743400",
+    "title": "Web Application Development",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS341",
+    "number": "1743410",
+    "title": "Web Applications Development",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS345",
+    "number": "1743450",
+    "title": "Operating Systems for Business Applications",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=158"
+  },
+  {
+    "code": "CIS351",
+    "number": "1743510",
+    "title": "Management Information Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS352",
+    "number": "1743520",
+    "title": "Business Process Management",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS361",
+    "number": "1743610",
+    "title": "Financial Management",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS365",
+    "number": "1743650",
+    "title": "Banking and Finance",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS371",
+    "number": "1743710",
+    "title": "Health Information Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS381",
+    "number": "1743812",
+    "title": "Mobile Application Development",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS382",
+    "number": "1743820",
+    "title": "Fundamentals of Multimedia",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS383",
+    "number": "1743830",
+    "title": "Operations Research",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS387",
+    "number": "1743870",
+    "title": "Geographic Information Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS390",
+    "number": "1743900",
+    "title": "Practical Training",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS391",
+    "number": "1743910",
+    "title": "Practical Training",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS401",
+    "number": "1744011",
+    "title": "Multimedia for Web Design",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS410",
+    "number": "1744100",
+    "title": "Selected Programming Languages",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS411",
+    "number": "1744110",
+    "title": "Advanced Web Application Development",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS412",
+    "number": "1744120",
+    "title": "Advanced Database",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS413",
+    "number": "1744130",
+    "title": "Advanced Mobile Application Development",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS414",
+    "number": "1744140",
+    "title": "Parallel Programming",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS421",
+    "number": "1744210",
+    "title": "Database Applications",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS422",
+    "number": "1744220",
+    "title": "Data Warehousing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=110"
+  },
+  {
+    "code": "CIS423",
+    "number": "1744230",
+    "title": "Big Data Management",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=110"
+  },
+  {
+    "code": "CIS428",
+    "number": "1744280",
+    "title": "Database Administration",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS429",
+    "number": "1744290",
+    "title": "Data Mining",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=158"
+  },
+  {
+    "code": "CIS430",
+    "number": "1744300",
+    "title": "Knowledge Based System",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS431",
+    "number": "1744310",
+    "title": "Decision Support Systems and Intelligent Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS432",
+    "number": "",
+    "title": "Enterprise Information Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/SiteAssets/Pages/Programs/CIS%20Study%20Plan%202021-%20English.pdf"
+  },
+  {
+    "code": "CIS433",
+    "number": "1744330",
+    "title": "Information Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS434",
+    "number": "1744341",
+    "title": "Security Analytics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=526"
+  },
+  {
+    "code": "CIS435",
+    "number": "1744351",
+    "title": "Information Retrieval",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS436",
+    "number": "1744360",
+    "title": "Privacy of Healthcare Information",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS437",
+    "number": "1744370",
+    "title": "Geographic Information Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS438",
+    "number": "1744380",
+    "title": "Deep Learning",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS439",
+    "number": "1744390",
+    "title": "Project Management",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=109"
+  },
+  {
+    "code": "CIS441",
+    "number": "1744410",
+    "title": "Business Data Communication",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CIS442",
+    "number": "1744422",
+    "title": "Network Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS450",
+    "number": "1744500",
+    "title": "Management in Healthcare",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS451",
+    "number": "1744511",
+    "title": "E-Business Applications",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=526"
+  },
+  {
+    "code": "CIS452",
+    "number": "1744520",
+    "title": "Business Planning and Control",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS453",
+    "number": "1744530",
+    "title": "Accounting Information Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS454",
+    "number": "1744542",
+    "title": "Business Process Managment",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS457",
+    "number": "1744571",
+    "title": "Digital Marketing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS461",
+    "number": "1744610",
+    "title": "Financial Information Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS463",
+    "number": "1744630",
+    "title": "Financial Reporting",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS471",
+    "number": "1744711",
+    "title": "Financial Accountng Analysis",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS472",
+    "number": "1744720",
+    "title": "Hospital Management",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS474",
+    "number": "1744740",
+    "title": "Health Care Billing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CIS475",
+    "number": "1744750",
+    "title": "Principles of Modern Operating Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS476",
+    "number": "1744760",
+    "title": "Cloud Computing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS482",
+    "number": "1744820",
+    "title": "Operations Research",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=158"
+  },
+  {
+    "code": "CIS491",
+    "number": "1744910",
+    "title": "Graduation Project",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS492",
+    "number": "1744920",
+    "title": "Graduation Project",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS493",
+    "number": "1744931",
+    "title": "Special Topics in Computer Information Systems(1)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS494",
+    "number": "1744941",
+    "title": "Special Topics in Computer Information Systems(2)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CIS495",
+    "number": "1744951",
+    "title": "Special Topics in Computer Information Systems(3)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CPE200",
+    "number": "1712000",
+    "title": "Numerical Analysis",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=116"
+  },
+  {
+    "code": "CPE211",
+    "number": "1712111",
+    "title": "Scripting Languages Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "CPE231",
+    "number": "1712310",
+    "title": "Digital Logic Design",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "CPE232",
+    "number": "1712320",
+    "title": "Digital Logic Design Lab",
+    "source": "https://www.just.edu.jo/FACULTIESANDDEPARTMENTS/IT/Departments/NES/Pages/viewplan.aspx?planno=767"
+  },
+  {
+    "code": "CPE233",
+    "number": "1712330",
+    "title": "Digital Logic Design Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/NES/Pages/viewplan.aspx?planno=159"
+  },
+  {
+    "code": "CPE234",
+    "number": "",
+    "title": "Digital Logic Design and Computer Architecture",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/SiteAssets/Pages/Study-Plans/CPE_English_2016.pdf"
+  },
+  {
+    "code": "CPE235",
+    "number": "",
+    "title": "Digital Logic Design Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/SiteAssets/Pages/Study-Plans/CPE_English_2016.pdf"
+  },
+  {
+    "code": "CPE236",
+    "number": "1712360",
+    "title": "Digital Logic Design",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "CPE237",
+    "number": "",
+    "title": "Digital Logic Design Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/SiteAssets/Pages/Study-Plans/CPE_English_2016.pdf"
+  },
+  {
+    "code": "CPE252",
+    "number": "1712520",
+    "title": "Computer Organization and Design",
+    "source": "https://www.just.edu.jo/FACULTIESANDDEPARTMENTS/IT/Departments/NES/Pages/viewplan.aspx?planno=767"
+  },
+  {
+    "code": "CPE253",
+    "number": "1712530",
+    "title": "Digital Logic Design Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/NES/Pages/viewplan.aspx?planno=159"
+  },
+  {
+    "code": "CPE261",
+    "number": "272610",
+    "title": "Applied Mathematics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE300",
+    "number": "1713002",
+    "title": "Workshop in Computers Maintenance and Operation",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cpe/Pages/viewplan.aspx?planno=636"
+  },
+  {
+    "code": "CPE311",
+    "number": "1713112",
+    "title": "Object-Oriented Software Analysis & Design",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE312",
+    "number": "1713120",
+    "title": "Engineering Computations",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE341",
+    "number": "1713410",
+    "title": "Applied Probability and Queuing Theory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE350",
+    "number": "1713500",
+    "title": "Hdl Computer Design Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE351",
+    "number": "1713512",
+    "title": "Microprocessor Systems",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "CPE352",
+    "number": "1713520",
+    "title": "Computer Architecture",
+    "source": "https://www.just.edu.jo/FACULTIESANDDEPARTMENTS/IT/Departments/NES/Pages/viewplan.aspx?planno=767"
+  },
+  {
+    "code": "CPE353",
+    "number": "",
+    "title": "Microprocessors Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/SiteAssets/Pages/Study-Plans/CPE_English_2016.pdf"
+  },
+  {
+    "code": "CPE354",
+    "number": "1713541",
+    "title": "Microprocessor Systems Lab",
+    "source": "https://www.just.edu.jo/FACULTIESANDDEPARTMENTS/IT/Departments/NES/Pages/viewplan.aspx?planno=767"
+  },
+  {
+    "code": "CPE380",
+    "number": "1713800",
+    "title": "Project Management",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CPE411",
+    "number": "1714110",
+    "title": "Visual Programming",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CPE412",
+    "number": "1714120",
+    "title": "Simulation and Modelling",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE420",
+    "number": "1714200",
+    "title": "Digital Integrated Circuits",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=156"
+  },
+  {
+    "code": "CPE421",
+    "number": "1714210",
+    "title": "Digital Integrated Circuits",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE433",
+    "number": "1714330",
+    "title": "Advanced Digital Systems Design",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=156"
+  },
+  {
+    "code": "CPE440",
+    "number": "1714400",
+    "title": "Project Management",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE441",
+    "number": "1714410",
+    "title": "Data Communication",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "CPE442",
+    "number": "1714420",
+    "title": "Computer Networks",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "CPE451",
+    "number": "1714512",
+    "title": "Introduction to Embedded Systems",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE452",
+    "number": "1714520",
+    "title": "Microprocessor Interfacing Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE453",
+    "number": "1714531",
+    "title": "Digital Integrated Circuits Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE454",
+    "number": "1714540",
+    "title": "Interfacing Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cpe/Pages/viewplan.aspx?planno=636"
+  },
+  {
+    "code": "CPE470",
+    "number": "1714700",
+    "title": "Operating Systems",
+    "source": "https://www.just.edu.jo/FACULTIESANDDEPARTMENTS/IT/Departments/NES/Pages/viewplan.aspx?planno=767"
+  },
+  {
+    "code": "CPE471",
+    "number": "1714710",
+    "title": "Systems Software Design ,Development , and Documentation",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE472",
+    "number": "1714720",
+    "title": "Operating Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE473",
+    "number": "1714730",
+    "title": "Operating Systems",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "CPE480",
+    "number": "1714800",
+    "title": "Artificial Intelligence",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE481",
+    "number": "1714810",
+    "title": "Introduction to Image Processing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cpe/Pages/viewplan.aspx?planno=636"
+  },
+  {
+    "code": "CPE491",
+    "number": "1714913",
+    "title": "Practical Training",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE510",
+    "number": "1715100",
+    "title": "Introduction to Parallel Algorithms and Programming",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE521",
+    "number": "1715210",
+    "title": "Distributed Databases Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE523",
+    "number": "1715230",
+    "title": "VLSI System Design",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE533",
+    "number": "1715331",
+    "title": "Advanced Digital Systems Design",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE540",
+    "number": "1715400",
+    "title": "Introduction to Quantum Computing",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE541",
+    "number": "1715410",
+    "title": "Internetworking",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE542",
+    "number": "1715420",
+    "title": "Network Management and Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE544",
+    "number": "1715440",
+    "title": "Networked Multimedia Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE547",
+    "number": "1715470",
+    "title": "Reliability and Availability",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE551",
+    "number": "1715510",
+    "title": "Advanced Computer Architecture",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE552",
+    "number": "1715520",
+    "title": "Computer Design",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE554",
+    "number": "1715540",
+    "title": "Embedded Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=156"
+  },
+  {
+    "code": "CPE557",
+    "number": "1715570",
+    "title": "Reliability and Availability",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE559",
+    "number": "",
+    "title": "Computer Systems Project",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/SiteAssets/Pages/Study-Plans/CPE_English_2016.pdf"
+  },
+  {
+    "code": "CPE560",
+    "number": "1715600",
+    "title": "Distributed Systems and Middleware",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "CPE561",
+    "number": "1715610",
+    "title": "Introduction to Robotics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE562",
+    "number": "1715620",
+    "title": "Introduction to Neural and Fuzzy Computing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE571",
+    "number": "1715711",
+    "title": "System Software Design",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE572",
+    "number": "1715720",
+    "title": "Real Time Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE579",
+    "number": "1715790",
+    "title": "Software Design and Development Project",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE581",
+    "number": "1715811",
+    "title": "Computer Vision",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE582",
+    "number": "1715820",
+    "title": "Computer Graphics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE583",
+    "number": "1715830",
+    "title": "Emerging Technologies in IT",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE584",
+    "number": "1715840",
+    "title": "Introduction to Neural and Fuzzy Computing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE585",
+    "number": "1715851",
+    "title": "Cloud Computing",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "CPE586",
+    "number": "1715860",
+    "title": "Internet of Things and Smart Systems",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE591",
+    "number": "1715910",
+    "title": "Graduation Project(1)",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE592",
+    "number": "1715920",
+    "title": "Graduation Project(2)",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=764"
+  },
+  {
+    "code": "CPE593",
+    "number": "1715930",
+    "title": "Special Topics in Computer Engineering",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE594",
+    "number": "1715940",
+    "title": "Special Topics in Computer Engineering (2)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE595",
+    "number": "1715950",
+    "title": "Special Topics in Computer Engineering (3)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CPE596",
+    "number": "1715960",
+    "title": "New Trends in Computer Engineering",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cpe/Pages/viewplan.aspx?planno=636"
+  },
+  {
+    "code": "CPE597",
+    "number": "1715970",
+    "title": "Special Topics in Computer Engineering",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cpe/Pages/viewplan.aspx?planno=636"
+  },
+  {
+    "code": "CS100",
+    "number": "941000",
+    "title": "Computer Skills",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=99"
+  },
+  {
+    "code": "CS101",
+    "number": "1731012",
+    "title": "Introduction to Programming",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=602"
+  },
+  {
+    "code": "CS112",
+    "number": "1731121",
+    "title": "Introduction to Object- Oriented Programming",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS113",
+    "number": "1731130",
+    "title": "Object-Oriented Programming Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=158"
+  },
+  {
+    "code": "CS180",
+    "number": "1721800",
+    "title": "Management",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS181",
+    "number": "1731810",
+    "title": "Linear Algebra",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=765"
+  },
+  {
+    "code": "CS211",
+    "number": "1732112",
+    "title": "Data Structures",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "CS214",
+    "number": "1732140",
+    "title": "Object-Oriented Software Modelling",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS215",
+    "number": "1732151",
+    "title": "Current Programming Techniques",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS216",
+    "number": "1732160",
+    "title": "Object-Oriented Software Modeling Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=765"
+  },
+  {
+    "code": "CS280",
+    "number": "1722800",
+    "title": "Accounting",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS282",
+    "number": "1732821",
+    "title": "Theory of Computing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS284",
+    "number": "1732841",
+    "title": "Analysis and Design of Algorithms",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "CS285",
+    "number": "1722850",
+    "title": "Marketing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS288",
+    "number": "1722880",
+    "title": "Financial Management",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS310",
+    "number": "1723100",
+    "title": "Software Engineering",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS311",
+    "number": "1733110",
+    "title": "UNIX Programming",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS312",
+    "number": "1723120",
+    "title": "Object-Oriented Programming",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS315",
+    "number": "1733150",
+    "title": "Contemporary Programming Techniques",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS318",
+    "number": "1733180",
+    "title": "Human-Computer Interaction",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CS328",
+    "number": "1723280",
+    "title": "Database Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS335",
+    "number": "1723350",
+    "title": "Library Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS337",
+    "number": "1723370",
+    "title": "Information Systems Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS342",
+    "number": "1733420",
+    "title": "Computer Networks",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "CS351",
+    "number": "1733510",
+    "title": "Computer Architecture",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS352",
+    "number": "1733520",
+    "title": "Computer Organization and Design",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS362",
+    "number": "1733620",
+    "title": "Artificial Intelligence",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "CS375",
+    "number": "1733750",
+    "title": "Operating Systems",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "CS380",
+    "number": "1733800",
+    "title": "Introduction to Bioinformatics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS381",
+    "number": "1723810",
+    "title": "Software Documentation",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS382",
+    "number": "1723820",
+    "title": "Fundamentals of Multimedia",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS383",
+    "number": "1723830",
+    "title": "Operations Research",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS385",
+    "number": "1733850",
+    "title": "Fundamentals of Multimedia",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "CS387",
+    "number": "1723870",
+    "title": "Geojraphic Information Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS390",
+    "number": "1733900",
+    "title": "Practical Training",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=385"
+  },
+  {
+    "code": "CS391",
+    "number": "1733910",
+    "title": "Practical Training",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS410",
+    "number": "1734100",
+    "title": "Visual Programming Languages",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS411",
+    "number": "1734110",
+    "title": "Mobile Applications Design and Development",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cpe/Pages/viewplan.aspx?planno=636"
+  },
+  {
+    "code": "CS412",
+    "number": "1734120",
+    "title": "Advanced Topics in Programming",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "CS415",
+    "number": "1734150",
+    "title": "Contemporary Programming Techniques",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "CS421",
+    "number": "1724210",
+    "title": "Fourth Generation Languages",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=2"
+  },
+  {
+    "code": "CS422",
+    "number": "1734220",
+    "title": "Information Retrieval Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cpe/Pages/viewplan.aspx?planno=636"
+  },
+  {
+    "code": "CS428",
+    "number": "1724280",
+    "title": "Database Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS435",
+    "number": "1724350",
+    "title": "Health Information Manajement",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS437",
+    "number": "1724370",
+    "title": "Information Systems Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=50"
+  },
+  {
+    "code": "CS441",
+    "number": "1734410",
+    "title": "Network Programming",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=109"
+  },
+  {
+    "code": "CS442",
+    "number": "1734421",
+    "title": "Wireless Networks",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS451",
+    "number": "1734511",
+    "title": "Computer Architecture",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=765"
+  },
+  {
+    "code": "CS462",
+    "number": "1734620",
+    "title": "Expert Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=109"
+  },
+  {
+    "code": "CS463",
+    "number": "1734630",
+    "title": "Knowledge Engineering",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=109"
+  },
+  {
+    "code": "CS464",
+    "number": "1734640",
+    "title": "Game Design and Development",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "CS472",
+    "number": "1734720",
+    "title": "Compiler Design",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS475",
+    "number": "1734751",
+    "title": "Distributed Computer Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=765"
+  },
+  {
+    "code": "CS476",
+    "number": "1734760",
+    "title": "High Performance Computing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS477",
+    "number": "1734771",
+    "title": "Web Technologies",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS480",
+    "number": "1734800",
+    "title": "Computer Graphics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS481",
+    "number": "1734810",
+    "title": "Computer Graphics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS482",
+    "number": "1734820",
+    "title": "Image Processing",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "CS483",
+    "number": "1734830",
+    "title": "Fundamentals of Bioinformatics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS484",
+    "number": "1734840",
+    "title": "Computer and Network Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS485",
+    "number": "1734850",
+    "title": "Multimedia Systems and Networking",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "CS486",
+    "number": "1734860",
+    "title": "Simulation and Modeling",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS487",
+    "number": "1734870",
+    "title": "Simulation & Modelling",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS491",
+    "number": "1734912",
+    "title": "Graduation Project",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=765"
+  },
+  {
+    "code": "CS492",
+    "number": "1734921",
+    "title": "Graduation Project",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=765"
+  },
+  {
+    "code": "CS495",
+    "number": "1734951",
+    "title": "Special Topics in Computer Science (3)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS496",
+    "number": "1734960",
+    "title": "Special Topics in Theoretical Computer Science",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS497",
+    "number": "1734970",
+    "title": "Special Topics in Computer Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CS498",
+    "number": "1734980",
+    "title": "Special Topics in Computer Applications",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/Pages/viewplan.aspx?planno=157"
+  },
+  {
+    "code": "CY101",
+    "number": "1771010",
+    "title": "Cybersecurity Fundamentals",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY111",
+    "number": "1771110",
+    "title": "Assembly Language Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY201",
+    "number": "",
+    "title": "Cybersecurity Ethics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Documents/Study%20Plan%20_%20Cybersecurity%20-English.pdf"
+  },
+  {
+    "code": "CY211",
+    "number": "1772111",
+    "title": "Programming for Cybersecurity",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY261",
+    "number": "1772610",
+    "title": "Cryptography",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY321",
+    "number": "1773214",
+    "title": "Database Systems Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY322",
+    "number": "1773221",
+    "title": "Database Systems and Security Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY341",
+    "number": "1773410",
+    "title": "Computer Networks",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY342",
+    "number": "1773420",
+    "title": "Computer Networks Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY343",
+    "number": "1773431",
+    "title": "Networks Security & Defense",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY344",
+    "number": "1773441",
+    "title": "Networks Security & Defense Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY345",
+    "number": "1773451",
+    "title": "Malware Analysis and Reverse Engineering",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY346",
+    "number": "",
+    "title": "Network Defense Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Documents/Study%20Plan%20_%20Cybersecurity%20-English.pdf"
+  },
+  {
+    "code": "CY371",
+    "number": "1773711",
+    "title": "Infrastructure Security Using Linux",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY375",
+    "number": "1773750",
+    "title": "Operating Systems and Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY381",
+    "number": "1773810",
+    "title": "Risk Management",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY391",
+    "number": "1773910",
+    "title": "Field Training",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY411",
+    "number": "1774111",
+    "title": "Cybersecurity Audits, Compliance, & Ethics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY412",
+    "number": "",
+    "title": "Mobile App Development",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Documents/Study%20Plan%20_%20Cybersecurity%20-English.pdf"
+  },
+  {
+    "code": "CY431",
+    "number": "1774310",
+    "title": "Software Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY432",
+    "number": "1774320",
+    "title": "Web Development & Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY433",
+    "number": "1774330",
+    "title": "Web Development & Security Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=743"
+  },
+  {
+    "code": "CY451",
+    "number": "1774512",
+    "title": "Security Analytics and Intelligence",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY452",
+    "number": "1774520",
+    "title": "Web Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "CY453",
+    "number": "1774530",
+    "title": "Cloud Computing Security",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "CY454",
+    "number": "1774540",
+    "title": "IOT Security",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "CY455",
+    "number": "1774550",
+    "title": "Healthcare Security and Privacy",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY456",
+    "number": "1774560",
+    "title": "Deep Learning",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY461",
+    "number": "1774610",
+    "title": "Introduction to Steganography",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY462",
+    "number": "1774620",
+    "title": "Advanced Cryptography",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY471",
+    "number": "1774712",
+    "title": "Introduction to Hardware Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY481",
+    "number": "1774812",
+    "title": "Ethical Hacking",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=743"
+  },
+  {
+    "code": "CY482",
+    "number": "1774821",
+    "title": "Ethical Hacking Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=743"
+  },
+  {
+    "code": "CY483",
+    "number": "1774831",
+    "title": "Digital Forensics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=743"
+  },
+  {
+    "code": "CY484",
+    "number": "",
+    "title": "Digital Forensics Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Documents/Study%20Plan%20_%20Cybersecurity%20-English.pdf"
+  },
+  {
+    "code": "CY485",
+    "number": "1774850",
+    "title": "Formal Methods for Cybersecurity",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY486",
+    "number": "1774860",
+    "title": "Mobile and Wireless Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "CY491",
+    "number": "",
+    "title": "Cybersecurity Capstone Project (1)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Documents/Study%20Plan%20_%20Cybersecurity%20-English.pdf"
+  },
+  {
+    "code": "CY492",
+    "number": "",
+    "title": "Cybersecurity Capstone Project (2)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Documents/Study%20Plan%20_%20Cybersecurity%20-English.pdf"
+  },
+  {
+    "code": "DS101",
+    "number": "1781011",
+    "title": "Fundamentals of Data Science and Artificial Intelligence",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "DS102",
+    "number": "1781020",
+    "title": "Fundamentals of Data Science Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=158"
+  },
+  {
+    "code": "DS110",
+    "number": "1781100",
+    "title": "Programming for Data Science (1)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "DS321",
+    "number": "1783210",
+    "title": "Big Data",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "DS330",
+    "number": "1783300",
+    "title": "Deep Learning",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "DS331",
+    "number": "",
+    "title": "Deep Learning Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/SiteAssets/Pages/Programs/Health%20Information%20system%20-%20English-oct30%20updated%20v3.pdf"
+  },
+  {
+    "code": "DS342",
+    "number": "1783421",
+    "title": "Computer Networks",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "DS343",
+    "number": "1783430",
+    "title": "Computer Networks Laboratory",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "DS360",
+    "number": "1783600",
+    "title": "Information Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=526"
+  },
+  {
+    "code": "DS410",
+    "number": "1784100",
+    "title": "Internet Programming",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "DS430",
+    "number": "1784300",
+    "title": "Security Analytics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "DS432",
+    "number": "1784320",
+    "title": "Data Mining",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "DS451",
+    "number": "1784510",
+    "title": "Information Retrieval",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "DS454",
+    "number": "1784540",
+    "title": "Project Management",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "DS458",
+    "number": "1784580",
+    "title": "Business Analytics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "DS476",
+    "number": "1784760",
+    "title": "Cloud Computing",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "HI102",
+    "number": "2031020",
+    "title": "Introduction to Health Information Systems and Management",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "HI201",
+    "number": "2032010",
+    "title": "Web Design Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "HI284",
+    "number": "2032840",
+    "title": "Visual Programming for Health Information Systems Students",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "HI285",
+    "number": "2032850",
+    "title": "Visual Programming for Health Information Systems Students (Lab)",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "HI321",
+    "number": "2033211",
+    "title": "Healthcare Data Analytics",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "HI322",
+    "number": "2033220",
+    "title": "Healthcare Data Analytics (Lab)",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "HI332",
+    "number": "2033321",
+    "title": "Systems Analysis and Design",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Pages/viewplan.aspx?planno=835"
+  },
+  {
+    "code": "HI335",
+    "number": "2033350",
+    "title": "Developing Mobile Applications and Telemedicine",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "HI341",
+    "number": "2033410",
+    "title": "Information Security and Networks Technology and Policies",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "HI391",
+    "number": "2033911",
+    "title": "Practical Training",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "HI408",
+    "number": "2034080",
+    "title": "Internet Programming",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "HI409",
+    "number": "2034090",
+    "title": "Internet Programming Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "HI414",
+    "number": "2034140",
+    "title": "Digital Marketing in Healthcare",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "HI420",
+    "number": "2034201",
+    "title": "Applications of Artificial Intelligence in Healthcare",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "HI421",
+    "number": "2034211",
+    "title": "Database Applications",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "HI422",
+    "number": "2034220",
+    "title": "Applications of Artificial Intelligence in Healthcare (Lab)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "HI423",
+    "number": "2034230",
+    "title": "Medical Image Processing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "HI431",
+    "number": "",
+    "title": "Management Of Health Care Systems and Quality Control",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/SiteAssets/Pages/Programs/Health%20Information%20system%20-%20English-oct30%20updated%20v3.pdf"
+  },
+  {
+    "code": "HI433",
+    "number": "",
+    "title": "Modeling and Simulation in Healthcare",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/SiteAssets/Pages/Programs/Health%20Information%20system%20-%20English-oct30%20updated%20v3.pdf"
+  },
+  {
+    "code": "HI435",
+    "number": "",
+    "title": "Health Care Financial Management",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/SiteAssets/Pages/Programs/Health%20Information%20system%20-%20English-oct30%20updated%20v3.pdf"
+  },
+  {
+    "code": "HI442",
+    "number": "",
+    "title": "System Analysis and Design",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/SiteAssets/Pages/Programs/Health%20Information%20system%20-%20English-oct30%20updated%20v3.pdf"
+  },
+  {
+    "code": "HI491",
+    "number": "2034911",
+    "title": "Practical Training",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "HI492",
+    "number": "2034921",
+    "title": "Practical Training",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "HI493",
+    "number": "2034931",
+    "title": "Graduation Project",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "HI494",
+    "number": "2034941",
+    "title": "Graduation Project",
+    "source": "https://just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=749"
+  },
+  {
+    "code": "HSS101CS",
+    "number": "8210111",
+    "title": "Introduction to Programming",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "HSS102SE",
+    "number": "8210211",
+    "title": "English Skills in Information Technology",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "HSS103SE",
+    "number": "",
+    "title": "Introduction to Information Technology",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cs/SiteAssets/Pages/Programs/CS-English-Study%20Plan%202021.pdf"
+  },
+  {
+    "code": "HSS106CS",
+    "number": "821061",
+    "title": "Introduction to Programming Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "HSS112SE",
+    "number": "821127",
+    "title": "Introduction to Object- Oriented Programming",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "HSS113SE",
+    "number": "821131",
+    "title": "Introduction to Object- Oriented Programming Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "HSS203DS",
+    "number": "822031",
+    "title": "Communication and Professional Ethics",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "HSS211CS",
+    "number": "822112",
+    "title": "Data Structures",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "HSS212CS",
+    "number": "822123",
+    "title": "Data Structures Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=830"
+  },
+  {
+    "code": "HSS221DS",
+    "number": "822215",
+    "title": "Fundamentals of Database Systems",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "HSS236CPE",
+    "number": "822360",
+    "title": "Digital Logic Design",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "HSS256CPE",
+    "number": "822560",
+    "title": "Computer Organization and Design",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "IOT201",
+    "number": "2012010",
+    "title": "Introduction to Iots",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT210",
+    "number": "2012101",
+    "title": "Iots Programming",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT211",
+    "number": "2012110",
+    "title": "Iots Programming Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT310",
+    "number": "2013101",
+    "title": "Iots Web Applications Development",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT311",
+    "number": "2013111",
+    "title": "Iots Mobile Applications Development",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT312",
+    "number": "2013120",
+    "title": "Iots Web Applications Development Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT313",
+    "number": "2013130",
+    "title": "Iots Mobile Applications Development Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT330",
+    "number": "2013300",
+    "title": "Cryptography and Information Security",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT391",
+    "number": "2013910",
+    "title": "Practical Training",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT420",
+    "number": "2014200",
+    "title": "Wireless Networks",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT421",
+    "number": "2014210",
+    "title": "Wireless Networks Laboratory",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT422",
+    "number": "2014221",
+    "title": "Wireless Sensor Networks",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT423",
+    "number": "2014230",
+    "title": "Iots in 5g Mobile Technologies",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT424",
+    "number": "2014240",
+    "title": "Wireless Sensor Networks Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT431",
+    "number": "2014311",
+    "title": "Security of Iots",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT432",
+    "number": "2014320",
+    "title": "Iots and Cloud Computing Security",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT433",
+    "number": "2014330",
+    "title": "Security of Iots Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT440",
+    "number": "2014402",
+    "title": "Iots Data Analytics",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT441",
+    "number": "2014410",
+    "title": "Iots Data Visualization and Exploration",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT442",
+    "number": "2014420",
+    "title": "Iots Data Analytics Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT450",
+    "number": "2014500",
+    "title": "Iots and Cloud Integration",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT451",
+    "number": "2014511",
+    "title": "Smart Systems",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT452",
+    "number": "2014521",
+    "title": "Real-Time Systems",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT453",
+    "number": "2014530",
+    "title": "Smart Systems Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT454",
+    "number": "2014540",
+    "title": "Real-Time Systems Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT460",
+    "number": "2014601",
+    "title": "Microcontrollers for Iots",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT461",
+    "number": "2014610",
+    "title": "Microcontrollers for Iots Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT470",
+    "number": "2014700",
+    "title": "Applications of Iots in Medicine and Healthcare",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT491",
+    "number": "2014910",
+    "title": "Graduation Project",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT492",
+    "number": "2014920",
+    "title": "Graduation Project",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT493",
+    "number": "2014930",
+    "title": "Special Topics in Iots",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT494",
+    "number": "2014940",
+    "title": "Special Topics in Iots",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "IOT495",
+    "number": "2014950",
+    "title": "Special Topics in Iots",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=832"
+  },
+  {
+    "code": "NES201",
+    "number": "1752011",
+    "title": "Communication Skills and Professional Ethics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cpe/Pages/viewplan.aspx?planno=636"
+  },
+  {
+    "code": "NES202",
+    "number": "1752020",
+    "title": "Introduction to UNIX",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES301",
+    "number": "1753010",
+    "title": "Probability and Queuing Theory",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES311",
+    "number": "1753110",
+    "title": "Data Communication",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES312",
+    "number": "1753120",
+    "title": "Fundamentals of Computer Networks",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES352",
+    "number": "1753520",
+    "title": "Cryptography and Information Security",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES411",
+    "number": "1754110",
+    "title": "Network Programming",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES412",
+    "number": "1754120",
+    "title": "Network Simulation and Modelling",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES413",
+    "number": "1754130",
+    "title": "Computer Networks Laboratory",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES415",
+    "number": "1754150",
+    "title": "Networking Protocols",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES416",
+    "number": "1754160",
+    "title": "Network Programming",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES440",
+    "number": "1754400",
+    "title": "Wireless Networks",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES441",
+    "number": "1754410",
+    "title": "Wireless Networks",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES442",
+    "number": "1754420",
+    "title": "Wireless Networks Laboratory",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES451",
+    "number": "1754510",
+    "title": "Basics of Information System Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/NES/Pages/viewplan.aspx?planno=159"
+  },
+  {
+    "code": "NES452",
+    "number": "1754520",
+    "title": "Cryptography and Network Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/NES/Pages/viewplan.aspx?planno=159"
+  },
+  {
+    "code": "NES453",
+    "number": "1754530",
+    "title": "Network Security",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES454",
+    "number": "1754540",
+    "title": "Computer Network Defense",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES455",
+    "number": "1754550",
+    "title": "Information Security Laboratory",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES456",
+    "number": "1754560",
+    "title": "Network Security Laboratory",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES460",
+    "number": "1754600",
+    "title": "Multimedia Networking",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES470",
+    "number": "1754700",
+    "title": "Network Management",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES490",
+    "number": "1754901",
+    "title": "Practical Training",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES510",
+    "number": "1755100",
+    "title": "Network Simulation and Modeling",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES531",
+    "number": "1755310",
+    "title": "Network Management",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES540",
+    "number": "1755400",
+    "title": "Wireless Networking Protocols",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES541",
+    "number": "1755410",
+    "title": "Wireless Networks Security",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES543",
+    "number": "1755430",
+    "title": "Wireless Networks Laboratory",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES545",
+    "number": "1755450",
+    "title": "The Internet of Things",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES552",
+    "number": "1755520",
+    "title": "Reverse Engineering and Malware Analysis",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES553",
+    "number": "1755530",
+    "title": "Network Security Laboratory",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/NES/Pages/viewplan.aspx?planno=159"
+  },
+  {
+    "code": "NES554",
+    "number": "1755540",
+    "title": "Computer Network Defence",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/NES/Pages/viewplan.aspx?planno=159"
+  },
+  {
+    "code": "NES555",
+    "number": "1755550",
+    "title": "Ethical Hacking Laboratory",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES556",
+    "number": "1755560",
+    "title": "Digital Forensics",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES557",
+    "number": "1755570",
+    "title": "Software Security",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES562",
+    "number": "1755620",
+    "title": "Applications of Multimedia Networking",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES580",
+    "number": "1755800",
+    "title": "Emerging Networking Technologies",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES581",
+    "number": "1755810",
+    "title": "Artificial Intelligence and Machine Learning",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES591",
+    "number": "1755910",
+    "title": "Graduation Project (1)",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES592",
+    "number": "1755921",
+    "title": "Graduation Project (2)",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "NES595",
+    "number": "1755951",
+    "title": "Special Topics in Network Engineering and Security",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=819"
+  },
+  {
+    "code": "RB201",
+    "number": "2042010",
+    "title": "Introduction to Robotics",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/Pages/viewplan.aspx?planno=602"
+  },
+  {
+    "code": "RB310",
+    "number": "",
+    "title": "Robotics Programming and Perception Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB321",
+    "number": "",
+    "title": "Artificial Intelligence Planning",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB322",
+    "number": "",
+    "title": "Optimization Algorithms",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB331",
+    "number": "",
+    "title": "Signals Analysis and Control Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB332",
+    "number": "",
+    "title": "Intelligent Embedded Operating Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB340",
+    "number": "",
+    "title": "Computer Vision",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB350",
+    "number": "",
+    "title": "Robot Kinematics and Dynamics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB360",
+    "number": "",
+    "title": "Mobile Sensor Networks",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB368",
+    "number": "",
+    "title": "Multi-Agent Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB391",
+    "number": "",
+    "title": "Practical Training",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB450",
+    "number": "",
+    "title": "Autonomous Systems",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB461",
+    "number": "",
+    "title": "Mobile Robotics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB462",
+    "number": "",
+    "title": "Mobile Robotics Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB463",
+    "number": "",
+    "title": "Robotics Design, Integration, and Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB464",
+    "number": "",
+    "title": "Industrial Robotics",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB465",
+    "number": "",
+    "title": "Industrial Robotics Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB466",
+    "number": "",
+    "title": "Robotics Modeling and Control",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB467",
+    "number": "",
+    "title": "Internet of Robotic Things",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB471",
+    "number": "",
+    "title": "Reinforcement Learning",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB491",
+    "number": "",
+    "title": "Graduation Project 1",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB492",
+    "number": "",
+    "title": "Graduation Project 2",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB493",
+    "number": "",
+    "title": "Special Topics in Robotics 1",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB494",
+    "number": "",
+    "title": "Special Topics in Robotics 2",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "RB495",
+    "number": "",
+    "title": "Special Topics in Robotics 3",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/SiteAssets/Pages/Programs/Robo_Study%20Plan_In_English_2023_2024.pdf"
+  },
+  {
+    "code": "SE103",
+    "number": "",
+    "title": "Introduction to Information Technology",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/CyberSec/Documents/Study%20Plan%20_%20Cybersecurity%20-English.pdf"
+  },
+  {
+    "code": "SE112",
+    "number": "1761120",
+    "title": "Introduction to Object- Oriented Programming",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "SE210",
+    "number": "1762100",
+    "title": "Java Programming",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE211",
+    "number": "1762110",
+    "title": "Java Programming Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE220",
+    "number": "1762200",
+    "title": "Software Modelling",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "SE222",
+    "number": "1762220",
+    "title": "User Interface Design & Programming",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE223",
+    "number": "1762230",
+    "title": "User Interface Design & Programming Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE230",
+    "number": "1762300",
+    "title": "Fundamentals of Software Engineering",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE301",
+    "number": "1763011",
+    "title": "Systems Analysis, Modeling, and Design",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE310",
+    "number": "1763100",
+    "title": "Visual Programming",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "SE312",
+    "number": "1763120",
+    "title": "Design and Development of Parallel and Distributed Systems",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE313",
+    "number": "1763130",
+    "title": "Design and Development of Parallel and Distributed Systems Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE320",
+    "number": "1763200",
+    "title": "System Analysis and Design",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "SE321",
+    "number": "1763210",
+    "title": "Software Requirements Engineering",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "SE322",
+    "number": "1763220",
+    "title": "Software Design",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=116"
+  },
+  {
+    "code": "SE323",
+    "number": "1763231",
+    "title": "Software Documentation",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "SE324",
+    "number": "1763240",
+    "title": "Software Architecture & Design",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE325",
+    "number": "1763250",
+    "title": "Software Engineering Lab (2)",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "SE326",
+    "number": "1763260",
+    "title": "Software Engineering Lab",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "SE327",
+    "number": "1763270",
+    "title": "Software Requirements Engineering and Documentation",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE332",
+    "number": "1763320",
+    "title": "Software Engineering for Web Applications",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE333",
+    "number": "1763330",
+    "title": "Software Engineering for Web Applications Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE371",
+    "number": "1763710",
+    "title": "Client/Server Programming",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "SE382",
+    "number": "1763820",
+    "title": "Software Engineering Tools",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=116"
+  },
+  {
+    "code": "SE390",
+    "number": "1763900",
+    "title": "Practical Training",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE401",
+    "number": "1764010",
+    "title": "Software Engineering Economics",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE402",
+    "number": "1764020",
+    "title": "Software Product Management",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE410",
+    "number": "1764101",
+    "title": "Mobile Application Development",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE411",
+    "number": "1764110",
+    "title": "Component-Based Software Development",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE412",
+    "number": "1764120",
+    "title": "Selected Programming Languages",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "SE417",
+    "number": "1764170",
+    "title": "Software Engineering Tools",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=116"
+  },
+  {
+    "code": "SE420",
+    "number": "1764201",
+    "title": "Formal Methods in Software Engineering",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE430",
+    "number": "1764300",
+    "title": "Software Testing",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "SE431",
+    "number": "1764310",
+    "title": "Software Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "SE432",
+    "number": "1764320",
+    "title": "Software Engineering for Web Applications",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "SE436",
+    "number": "1764360",
+    "title": "Software Testing & Quality Assurance",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE437",
+    "number": "1764370",
+    "title": "Software Testing & Quality Assurance Lab",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE440",
+    "number": "1764400",
+    "title": "Project Management",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/cis/Pages/viewplan.aspx?planno=766"
+  },
+  {
+    "code": "SE441",
+    "number": "1764411",
+    "title": "Software Quality Assurance",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "SE442",
+    "number": "1764421",
+    "title": "Software Processes & Project Management",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE443",
+    "number": "1764430",
+    "title": "Software Maintenance & Configuration Management",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE444",
+    "number": "1764440",
+    "title": "Secure Software Construction",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE471",
+    "number": "1764710",
+    "title": "Client/Server Programming",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Pages/viewplan.aspx?planno=116"
+  },
+  {
+    "code": "SE472",
+    "number": "1764720",
+    "title": "Embedded Software Engineering",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE473",
+    "number": "1764730",
+    "title": "Large Scale Systems Design",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE491",
+    "number": "1764911",
+    "title": "Graduation Project(1)",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE492",
+    "number": "1764921",
+    "title": "Graduation Project(2)",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE493",
+    "number": "1764930",
+    "title": "Special Topics in Software Engineering(1)",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE494",
+    "number": "1764940",
+    "title": "Special Topics in Software Engineering(2)",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE495",
+    "number": "1764950",
+    "title": "Special Topics in Software Engineering(3)",
+    "source": "https://www.just.edu.jo/facultiesanddepartments/it/pages/viewplan.aspx?planno=854"
+  },
+  {
+    "code": "SE496",
+    "number": "1764960",
+    "title": "Special Topics in Software Requirements Engineering",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "SE497",
+    "number": "1764970",
+    "title": "Special Topics in Software Design",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "SE498",
+    "number": "1764980",
+    "title": "Special Topics in Software Testing & Debugging",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  },
+  {
+    "code": "SE499",
+    "number": "1764990",
+    "title": "Special Topics in Software Security",
+    "source": "https://www.just.edu.jo/FacultiesandDepartments/it/Departments/SE/Pages/viewplan.aspx?planno=638"
+  }
+]
