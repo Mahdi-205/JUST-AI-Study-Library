@@ -1,0 +1,26 @@
+{
+  "name": "just-study-library",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24.12"
+  },
+  "scripts": {
+    "start": "node src/start.ts",
+    "reviewer-password": "node src/start.ts --change-password",
+    "test": "node --test tests/library.test.ts",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "5.3.0",
+    "multer": "2.5.0",
+    "pdf-lib": "1.17.1"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "@types/multer": "2.3.0",
+    "@types/node": "24.19.5",
+    "typescript": "5.9.3"
+  }
+}
